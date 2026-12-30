@@ -12,10 +12,10 @@ Edit, convert, batch process and share your photos.
 
 ## Screenshots
 
-<p align="center">
-  <img src="screenshots/home.png" width="280" alt="Home screen">
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/ad023264-643d-4c8a-b963-ed0a8c1fe850" width="280" alt="Home screen">
   &nbsp;&nbsp;
-  <img src="screenshots/editor.png" width="280" alt="Photo editor">
+  <img src="https://github.com/user-attachments/assets/4bc14a97-ae9c-42d5-bd86-6213b183e850" width="280" alt="Photo editor">
 </p>
 
 ## Features
@@ -36,7 +36,7 @@ AI enhance and clean-up is not available yet.
 You need [Flutter](https://docs.flutter.dev/get-started/install) 3.47 or newer and an Android device or emulator.
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/VihangaHarshadewa/ImageCraft
 cd ImageCraft
 flutter pub get
 flutter run
